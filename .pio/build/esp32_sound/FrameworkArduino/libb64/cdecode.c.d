@@ -1,0 +1,3 @@
+.pio/build/esp32_sound/FrameworkArduino/libb64/cdecode.c.o: \
+ C:/Users/Atharv/.platformio/packages/framework-arduinoespressif32/cores/esp32/libb64/cdecode.c \
+ C:/Users/Atharv/.platformio/packages/framework-arduinoespressif32/cores/esp32/libb64/cdecode.h
